@@ -1,25 +1,25 @@
 {
   "name": "vizier",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "src/Vizier.mad",
   "importAliases": {
     ".": "src"
   },
   "dependencies": [
     {
-      "minVersion": "0.0.7",
-      "url": "https://github.com/brekk/study/archive/refs/tags/v0.0.7.zip",
-      "description": "Study"
+      "description": "Study",
+      "url": "https://github.com/brekk/study/archive/refs/tags/v0.2.2.zip",
+      "minVersion": "0.2.2"
     },
     {
-      "minVersion": "0.3.1",
-      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v0.3.1.zip",
-      "description": "PartyBus"
+      "description": "PartyBus",
+      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v1.0.8.zip",
+      "minVersion": "1.0.8"
     },
     {
-      "minVersion": "0.0.1",
-      "url": "https://github.com/brekk/shroud/archive/refs/tags/v0.0.1.zip",
-      "description": "Shroud"
+      "description": "Shroud",
+      "url": "https://github.com/brekk/shroud/archive/refs/tags/v3.0.1.zip",
+      "minVersion": "3.0.1"
     }
   ]
 }
